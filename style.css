@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card{
+    border: 1px solid black;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    align-items: center;
+    justify-content: start;
+    padding: 10px;
+}
+.profile-sec{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    text-align: center;
+    align-items: center;
+}
+.profile-title{
+    color: #0973B8;
+    font-weight: bold;
+}
+
+.profile-pic{
+    border: 3px solid green;
+    width: 80px;
+    height: 80px;
+}
+.profile-pic img{
+    object-fit: cover;
+    width: 100%;
+}
